@@ -26,8 +26,8 @@
     },
     "BR-05": {
       "syntax": "UBL",
-      "wrong": "<cbc:InvoiceTypeCode>380</cbc:InvoiceTypeCode>\n<cbc:BuyerReference>04011000-12345-34</cbc:BuyerReference>",
-      "right": "<cbc:InvoiceTypeCode>380</cbc:InvoiceTypeCode>\n<cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>\n<cbc:BuyerReference>04011000-12345-34</cbc:BuyerReference>"
+      "wrong": "<cbc:InvoiceTypeCode>380</cbc:InvoiceTypeCode>\n<cbc:BuyerReference>04011000-12345-03</cbc:BuyerReference>",
+      "right": "<cbc:InvoiceTypeCode>380</cbc:InvoiceTypeCode>\n<cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>\n<cbc:BuyerReference>04011000-12345-03</cbc:BuyerReference>"
     },
     "BR-06": {
       "syntax": "UBL",
@@ -171,8 +171,8 @@
     },
     "BR-36": {
       "syntax": "UBL",
-      "wrong": "<cac:AllowanceCharge>\n  <cbc:ChargeIndicator>true</cbc:ChargeIndicator>\n  <cbc:AllowanceChargeReason>Rabatt</cbc:AllowanceChargeReason>\n</cac:AllowanceCharge>",
-      "right": "<cac:AllowanceCharge>\n  <cbc:ChargeIndicator>true</cbc:ChargeIndicator>\n  <cbc:AllowanceChargeReason>Rabatt</cbc:AllowanceChargeReason>\n  <cbc:Amount currencyID=\"EUR\">50.00</cbc:Amount>\n</cac:AllowanceCharge>"
+      "wrong": "<cac:AllowanceCharge>\n  <cbc:ChargeIndicator>true</cbc:ChargeIndicator>\n  <cbc:AllowanceChargeReason>Versandkosten</cbc:AllowanceChargeReason>\n</cac:AllowanceCharge>",
+      "right": "<cac:AllowanceCharge>\n  <cbc:ChargeIndicator>true</cbc:ChargeIndicator>\n  <cbc:AllowanceChargeReason>Versandkosten</cbc:AllowanceChargeReason>\n  <cbc:Amount currencyID=\"EUR\">50.00</cbc:Amount>\n</cac:AllowanceCharge>"
     },
     "BR-37": {
       "syntax": "UBL",
@@ -182,7 +182,7 @@
     "BR-38": {
       "syntax": "UBL",
       "wrong": "<cac:AllowanceCharge>\n  <cbc:ChargeIndicator>true</cbc:ChargeIndicator>\n  <cbc:Amount currencyID=\"EUR\">50.00</cbc:Amount>\n</cac:AllowanceCharge>",
-      "right": "<cac:AllowanceCharge>\n  <cbc:ChargeIndicator>true</cbc:ChargeIndicator>\n  <cbc:AllowanceChargeReason>Mengenrabatt</cbc:AllowanceChargeReason>\n  <cbc:Amount currencyID=\"EUR\">50.00</cbc:Amount>\n</cac:AllowanceCharge>"
+      "right": "<cac:AllowanceCharge>\n  <cbc:ChargeIndicator>true</cbc:ChargeIndicator>\n  <cbc:AllowanceChargeReason>Versandkosten</cbc:AllowanceChargeReason>\n  <cbc:Amount currencyID=\"EUR\">50.00</cbc:Amount>\n</cac:AllowanceCharge>"
     },
     "BR-41": {
       "syntax": "UBL",
@@ -196,13 +196,13 @@
     },
     "BR-43": {
       "syntax": "UBL",
-      "wrong": "<cac:InvoiceLine>\n  <cbc:ID>1</cbc:ID>\n  <cac:AllowanceCharge>\n    <cbc:ChargeIndicator>true</cbc:ChargeIndicator>\n    <cbc:AllowanceChargeReason>Rabatt</cbc:AllowanceChargeReason>\n  </cac:AllowanceCharge>\n</cac:InvoiceLine>",
-      "right": "<cac:InvoiceLine>\n  <cbc:ID>1</cbc:ID>\n  <cac:AllowanceCharge>\n    <cbc:ChargeIndicator>true</cbc:ChargeIndicator>\n    <cbc:AllowanceChargeReason>Rabatt</cbc:AllowanceChargeReason>\n    <cbc:Amount currencyID=\"EUR\">50.00</cbc:Amount>\n  </cac:AllowanceCharge>\n</cac:InvoiceLine>"
+      "wrong": "<cac:InvoiceLine>\n  <cbc:ID>1</cbc:ID>\n  <cac:AllowanceCharge>\n    <cbc:ChargeIndicator>true</cbc:ChargeIndicator>\n    <cbc:AllowanceChargeReason>Expresszuschlag</cbc:AllowanceChargeReason>\n  </cac:AllowanceCharge>\n</cac:InvoiceLine>",
+      "right": "<cac:InvoiceLine>\n  <cbc:ID>1</cbc:ID>\n  <cac:AllowanceCharge>\n    <cbc:ChargeIndicator>true</cbc:ChargeIndicator>\n    <cbc:AllowanceChargeReason>Expresszuschlag</cbc:AllowanceChargeReason>\n    <cbc:Amount currencyID=\"EUR\">50.00</cbc:Amount>\n  </cac:AllowanceCharge>\n</cac:InvoiceLine>"
     },
     "BR-44": {
       "syntax": "UBL",
       "wrong": "<cac:InvoiceLine>\n  <cbc:ID>1</cbc:ID>\n  <cac:AllowanceCharge>\n    <cbc:ChargeIndicator>true</cbc:ChargeIndicator>\n    <cbc:Amount currencyID=\"EUR\">50.00</cbc:Amount>\n  </cac:AllowanceCharge>\n</cac:InvoiceLine>",
-      "right": "<cac:InvoiceLine>\n  <cbc:ID>1</cbc:ID>\n  <cac:AllowanceCharge>\n    <cbc:ChargeIndicator>true</cbc:ChargeIndicator>\n    <cbc:AllowanceChargeReason>Mengenrabatt</cbc:AllowanceChargeReason>\n    <cbc:Amount currencyID=\"EUR\">50.00</cbc:Amount>\n  </cac:AllowanceCharge>\n</cac:InvoiceLine>"
+      "right": "<cac:InvoiceLine>\n  <cbc:ID>1</cbc:ID>\n  <cac:AllowanceCharge>\n    <cbc:ChargeIndicator>true</cbc:ChargeIndicator>\n    <cbc:AllowanceChargeReason>Expresszuschlag</cbc:AllowanceChargeReason>\n    <cbc:Amount currencyID=\"EUR\">50.00</cbc:Amount>\n  </cac:AllowanceCharge>\n</cac:InvoiceLine>"
     },
     "BR-45": {
       "syntax": "UBL",
@@ -237,7 +237,7 @@
     "BR-51": {
       "syntax": "UBL",
       "wrong": "<cac:CardAccount>\n  <cbc:PrimaryAccountNumberID>4111111111111111</cbc:PrimaryAccountNumberID>\n  <cbc:NetworkID>NA</cbc:NetworkID>\n</cac:CardAccount>",
-      "right": "<cac:CardAccount>\n  <cbc:PrimaryAccountNumberID>************1111</cbc:PrimaryAccountNumberID>\n  <cbc:NetworkID>NA</cbc:NetworkID>\n</cac:CardAccount>"
+      "right": "<cac:CardAccount>\n  <cbc:PrimaryAccountNumberID>******1111</cbc:PrimaryAccountNumberID>\n  <cbc:NetworkID>NA</cbc:NetworkID>\n</cac:CardAccount>"
     },
     "BR-52": {
       "syntax": "UBL",
@@ -346,18 +346,18 @@
     },
     "BR-CO-17": {
       "syntax": "UBL",
-      "wrong": "<cac:TaxSubtotal>\n  <cbc:TaxableAmount currencyID=\"EUR\">1000.00</cbc:TaxableAmount>\n  <cbc:TaxAmount currencyID=\"EUR\">189.99</cbc:TaxAmount>\n  <cac:TaxCategory>\n    <cbc:ID>S</cbc:ID>\n    <cbc:Percent>19</cbc:Percent>\n    <cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme>\n  </cac:TaxCategory>\n</cac:TaxSubtotal>",
+      "wrong": "<cac:TaxSubtotal>\n  <cbc:TaxableAmount currencyID=\"EUR\">1000.00</cbc:TaxableAmount>\n  <cbc:TaxAmount currencyID=\"EUR\">70.00</cbc:TaxAmount>\n  <cac:TaxCategory>\n    <cbc:ID>S</cbc:ID>\n    <cbc:Percent>19</cbc:Percent>\n    <cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme>\n  </cac:TaxCategory>\n</cac:TaxSubtotal>",
       "right": "<cac:TaxSubtotal>\n  <cbc:TaxableAmount currencyID=\"EUR\">1000.00</cbc:TaxableAmount>\n  <cbc:TaxAmount currencyID=\"EUR\">190.00</cbc:TaxAmount>\n  <cac:TaxCategory>\n    <cbc:ID>S</cbc:ID>\n    <cbc:Percent>19</cbc:Percent>\n    <cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme>\n  </cac:TaxCategory>\n</cac:TaxSubtotal>"
     },
     "BR-CO-18": {
       "syntax": "UBL",
       "wrong": "<cac:LegalMonetaryTotal>\n  <cbc:TaxExclusiveAmount currencyID=\"EUR\">1000.00</cbc:TaxExclusiveAmount>\n  <cbc:TaxInclusiveAmount currencyID=\"EUR\">1000.00</cbc:TaxInclusiveAmount>\n</cac:LegalMonetaryTotal>",
-      "right": "<cac:TaxTotal>\n  <cbc:TaxAmount currencyID=\"EUR\">0.00</cbc:TaxAmount>\n  <cac:TaxSubtotal>\n    <cbc:TaxableAmount currencyID=\"EUR\">1000.00</cbc:TaxableAmount>\n    <cbc:TaxAmount currencyID=\"EUR\">0.00</cbc:TaxAmount>\n    <cac:TaxCategory>\n      <cbc:ID>E</cbc:ID>\n      <cbc:Percent>0</cbc:Percent>\n      <cbc:TaxExemptionReason>Kleinunternehmer nach 19 UStG</cbc:TaxExemptionReason>\n      <cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme>\n    </cac:TaxCategory>\n  </cac:TaxSubtotal>\n</cac:TaxTotal>\n<cac:LegalMonetaryTotal>\n  <cbc:TaxExclusiveAmount currencyID=\"EUR\">1000.00</cbc:TaxExclusiveAmount>\n  <cbc:TaxInclusiveAmount currencyID=\"EUR\">1000.00</cbc:TaxInclusiveAmount>\n</cac:LegalMonetaryTotal>"
+      "right": "<cac:TaxTotal>\n  <cbc:TaxAmount currencyID=\"EUR\">0.00</cbc:TaxAmount>\n  <cac:TaxSubtotal>\n    <cbc:TaxableAmount currencyID=\"EUR\">1000.00</cbc:TaxableAmount>\n    <cbc:TaxAmount currencyID=\"EUR\">0.00</cbc:TaxAmount>\n    <cac:TaxCategory>\n      <cbc:ID>E</cbc:ID>\n      <cbc:Percent>0</cbc:Percent>\n      <cbc:TaxExemptionReason>Kleinunternehmer nach § 19 UStG</cbc:TaxExemptionReason>\n      <cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme>\n    </cac:TaxCategory>\n  </cac:TaxSubtotal>\n</cac:TaxTotal>\n<cac:LegalMonetaryTotal>\n  <cbc:TaxExclusiveAmount currencyID=\"EUR\">1000.00</cbc:TaxExclusiveAmount>\n  <cbc:TaxInclusiveAmount currencyID=\"EUR\">1000.00</cbc:TaxInclusiveAmount>\n</cac:LegalMonetaryTotal>"
     },
     "BR-CO-19": {
       "syntax": "UBL",
-      "wrong": "<cbc:BuyerReference>04011000-12345-34</cbc:BuyerReference>\n<cac:InvoicePeriod/>",
-      "right": "<cbc:BuyerReference>04011000-12345-34</cbc:BuyerReference>\n<cac:InvoicePeriod>\n  <cbc:StartDate>2026-08-01</cbc:StartDate>\n  <cbc:EndDate>2026-08-31</cbc:EndDate>\n</cac:InvoicePeriod>"
+      "wrong": "<cbc:BuyerReference>04011000-12345-03</cbc:BuyerReference>\n<cac:InvoicePeriod/>",
+      "right": "<cbc:BuyerReference>04011000-12345-03</cbc:BuyerReference>\n<cac:InvoicePeriod>\n  <cbc:StartDate>2026-08-01</cbc:StartDate>\n  <cbc:EndDate>2026-08-31</cbc:EndDate>\n</cac:InvoicePeriod>"
     },
     "BR-CO-20": {
       "syntax": "UBL",
@@ -417,7 +417,7 @@
     "BR-DE-15": {
       "syntax": "UBL",
       "wrong": "<cbc:InvoiceTypeCode>380</cbc:InvoiceTypeCode>\n<cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>",
-      "right": "<cbc:InvoiceTypeCode>380</cbc:InvoiceTypeCode>\n<cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>\n<cbc:BuyerReference>04011000-12345-34</cbc:BuyerReference>"
+      "right": "<cbc:InvoiceTypeCode>380</cbc:InvoiceTypeCode>\n<cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>\n<cbc:BuyerReference>04011000-12345-03</cbc:BuyerReference>"
     },
     "BR-DE-16": {
       "syntax": "UBL",
@@ -436,7 +436,7 @@
     },
     "BR-DE-19": {
       "syntax": "UBL",
-      "wrong": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>58</cbc:PaymentMeansCode>\n  <cac:PayeeFinancialAccount>\n    <cbc:ID>DE02 1203 0000 0000 2020 51</cbc:ID>\n  </cac:PayeeFinancialAccount>\n</cac:PaymentMeans>",
+      "wrong": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>58</cbc:PaymentMeansCode>\n  <cac:PayeeFinancialAccount>\n    <cbc:ID>DE02120300000000202052</cbc:ID>\n  </cac:PayeeFinancialAccount>\n</cac:PaymentMeans>",
       "right": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>58</cbc:PaymentMeansCode>\n  <cac:PayeeFinancialAccount>\n    <cbc:ID>DE02120300000000202051</cbc:ID>\n  </cac:PayeeFinancialAccount>\n</cac:PaymentMeans>"
     },
     "BR-DE-2": {
@@ -446,7 +446,7 @@
     },
     "BR-DE-20": {
       "syntax": "UBL",
-      "wrong": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>59</cbc:PaymentMeansCode>\n  <cac:PaymentMandate>\n    <cbc:ID>MANDAT-2026-0007</cbc:ID>\n    <cac:PayerFinancialAccount>\n      <cbc:ID>DE02 1203 0000 0000 2020 51</cbc:ID>\n    </cac:PayerFinancialAccount>\n  </cac:PaymentMandate>\n</cac:PaymentMeans>",
+      "wrong": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>59</cbc:PaymentMeansCode>\n  <cac:PaymentMandate>\n    <cbc:ID>MANDAT-2026-0007</cbc:ID>\n    <cac:PayerFinancialAccount>\n      <cbc:ID>DE02120300000000202052</cbc:ID>\n    </cac:PayerFinancialAccount>\n  </cac:PaymentMandate>\n</cac:PaymentMeans>",
       "right": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>59</cbc:PaymentMeansCode>\n  <cac:PaymentMandate>\n    <cbc:ID>MANDAT-2026-0007</cbc:ID>\n    <cac:PayerFinancialAccount>\n      <cbc:ID>DE02120300000000202051</cbc:ID>\n    </cac:PayerFinancialAccount>\n  </cac:PaymentMandate>\n</cac:PaymentMeans>"
     },
     "BR-DE-21": {
@@ -472,12 +472,12 @@
     "BR-DE-24-a": {
       "syntax": "UBL",
       "wrong": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>54</cbc:PaymentMeansCode>\n</cac:PaymentMeans>",
-      "right": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>54</cbc:PaymentMeansCode>\n  <cac:CardAccount>\n    <cbc:PrimaryAccountNumberID>************1234</cbc:PrimaryAccountNumberID>\n    <cbc:NetworkID>NA</cbc:NetworkID>\n  </cac:CardAccount>\n</cac:PaymentMeans>"
+      "right": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>54</cbc:PaymentMeansCode>\n  <cac:CardAccount>\n    <cbc:PrimaryAccountNumberID>******1234</cbc:PrimaryAccountNumberID>\n    <cbc:NetworkID>NA</cbc:NetworkID>\n  </cac:CardAccount>\n</cac:PaymentMeans>"
     },
     "BR-DE-24-b": {
       "syntax": "UBL",
-      "wrong": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>54</cbc:PaymentMeansCode>\n  <cac:CardAccount>\n    <cbc:PrimaryAccountNumberID>************1234</cbc:PrimaryAccountNumberID>\n    <cbc:NetworkID>NA</cbc:NetworkID>\n  </cac:CardAccount>\n  <cac:PayeeFinancialAccount>\n    <cbc:ID>DE02120300000000202051</cbc:ID>\n  </cac:PayeeFinancialAccount>\n</cac:PaymentMeans>",
-      "right": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>54</cbc:PaymentMeansCode>\n  <cac:CardAccount>\n    <cbc:PrimaryAccountNumberID>************1234</cbc:PrimaryAccountNumberID>\n    <cbc:NetworkID>NA</cbc:NetworkID>\n  </cac:CardAccount>\n</cac:PaymentMeans>"
+      "wrong": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>54</cbc:PaymentMeansCode>\n  <cac:CardAccount>\n    <cbc:PrimaryAccountNumberID>******1234</cbc:PrimaryAccountNumberID>\n    <cbc:NetworkID>NA</cbc:NetworkID>\n  </cac:CardAccount>\n  <cac:PayeeFinancialAccount>\n    <cbc:ID>DE02120300000000202051</cbc:ID>\n  </cac:PayeeFinancialAccount>\n</cac:PaymentMeans>",
+      "right": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>54</cbc:PaymentMeansCode>\n  <cac:CardAccount>\n    <cbc:PrimaryAccountNumberID>******1234</cbc:PrimaryAccountNumberID>\n    <cbc:NetworkID>NA</cbc:NetworkID>\n  </cac:CardAccount>\n</cac:PaymentMeans>"
     },
     "BR-DE-25-a": {
       "syntax": "UBL",
@@ -506,13 +506,13 @@
     },
     "BR-DE-3": {
       "syntax": "UBL",
-      "wrong": "<cac:PostalAddress>\n  <cbc:StreetName>Musterstraße 1</cbc:StreetName>\n  <cbc:PostalZone>10115</cbc:PostalZone>\n  <cac:Country><cbc:IdentificationCode>DE</cbc:IdentificationCode></cac:Country>\n</cac:PostalAddress>",
-      "right": "<cac:PostalAddress>\n  <cbc:StreetName>Musterstraße 1</cbc:StreetName>\n  <cbc:CityName>Berlin</cbc:CityName>\n  <cbc:PostalZone>10115</cbc:PostalZone>\n  <cac:Country><cbc:IdentificationCode>DE</cbc:IdentificationCode></cac:Country>\n</cac:PostalAddress>"
+      "wrong": "<cac:AccountingSupplierParty>\n  <cac:Party>\n    <cac:PostalAddress>\n      <cbc:StreetName>Musterstraße 1</cbc:StreetName>\n      <cbc:PostalZone>10115</cbc:PostalZone>\n      <cac:Country><cbc:IdentificationCode>DE</cbc:IdentificationCode></cac:Country>\n    </cac:PostalAddress>\n  </cac:Party>\n</cac:AccountingSupplierParty>",
+      "right": "<cac:AccountingSupplierParty>\n  <cac:Party>\n    <cac:PostalAddress>\n      <cbc:StreetName>Musterstraße 1</cbc:StreetName>\n      <cbc:CityName>Berlin</cbc:CityName>\n      <cbc:PostalZone>10115</cbc:PostalZone>\n      <cac:Country><cbc:IdentificationCode>DE</cbc:IdentificationCode></cac:Country>\n    </cac:PostalAddress>\n  </cac:Party>\n</cac:AccountingSupplierParty>"
     },
     "BR-DE-30": {
       "syntax": "UBL",
-      "wrong": "<cac:PayeeParty>\n  <cac:PartyName><cbc:Name>Muster GmbH</cbc:Name></cac:PartyName>\n</cac:PayeeParty>",
-      "right": "<cac:PayeeParty>\n  <cac:PartyIdentification>\n    <cbc:ID schemeID=\"SEPA\">DE98ZZZ09999999999</cbc:ID>\n  </cac:PartyIdentification>\n  <cac:PartyName><cbc:Name>Muster GmbH</cbc:Name></cac:PartyName>\n</cac:PayeeParty>"
+      "wrong": "<cac:AccountingSupplierParty>\n  <cac:Party>\n    <cac:PartyLegalEntity>\n      <cbc:RegistrationName>Muster GmbH</cbc:RegistrationName>\n    </cac:PartyLegalEntity>\n  </cac:Party>\n</cac:AccountingSupplierParty>",
+      "right": "<cac:AccountingSupplierParty>\n  <cac:Party>\n    <cac:PartyIdentification>\n      <cbc:ID schemeID=\"SEPA\">DE98ZZZ09999999999</cbc:ID>\n    </cac:PartyIdentification>\n    <cac:PartyLegalEntity>\n      <cbc:RegistrationName>Muster GmbH</cbc:RegistrationName>\n    </cac:PartyLegalEntity>\n  </cac:Party>\n</cac:AccountingSupplierParty>"
     },
     "BR-DE-31": {
       "syntax": "UBL",
@@ -521,23 +521,23 @@
     },
     "BR-DE-4": {
       "syntax": "UBL",
-      "wrong": "<cac:PostalAddress>\n  <cbc:StreetName>Musterstraße 1</cbc:StreetName>\n  <cbc:CityName>Berlin</cbc:CityName>\n  <cac:Country><cbc:IdentificationCode>DE</cbc:IdentificationCode></cac:Country>\n</cac:PostalAddress>",
-      "right": "<cac:PostalAddress>\n  <cbc:StreetName>Musterstraße 1</cbc:StreetName>\n  <cbc:CityName>Berlin</cbc:CityName>\n  <cbc:PostalZone>10115</cbc:PostalZone>\n  <cac:Country><cbc:IdentificationCode>DE</cbc:IdentificationCode></cac:Country>\n</cac:PostalAddress>"
+      "wrong": "<cac:AccountingSupplierParty>\n  <cac:Party>\n    <cac:PostalAddress>\n      <cbc:StreetName>Musterstraße 1</cbc:StreetName>\n      <cbc:CityName>Berlin</cbc:CityName>\n      <cac:Country><cbc:IdentificationCode>DE</cbc:IdentificationCode></cac:Country>\n    </cac:PostalAddress>\n  </cac:Party>\n</cac:AccountingSupplierParty>",
+      "right": "<cac:AccountingSupplierParty>\n  <cac:Party>\n    <cac:PostalAddress>\n      <cbc:StreetName>Musterstraße 1</cbc:StreetName>\n      <cbc:CityName>Berlin</cbc:CityName>\n      <cbc:PostalZone>10115</cbc:PostalZone>\n      <cac:Country><cbc:IdentificationCode>DE</cbc:IdentificationCode></cac:Country>\n    </cac:PostalAddress>\n  </cac:Party>\n</cac:AccountingSupplierParty>"
     },
     "BR-DE-5": {
       "syntax": "UBL",
-      "wrong": "<cac:Contact>\n  <cbc:Telephone>+49 30 1234567</cbc:Telephone>\n  <cbc:ElectronicMail>rechnung@muster.de</cbc:ElectronicMail>\n</cac:Contact>",
-      "right": "<cac:Contact>\n  <cbc:Name>Buchhaltung</cbc:Name>\n  <cbc:Telephone>+49 30 1234567</cbc:Telephone>\n  <cbc:ElectronicMail>rechnung@muster.de</cbc:ElectronicMail>\n</cac:Contact>"
+      "wrong": "<cac:AccountingSupplierParty>\n  <cac:Party>\n    <cac:Contact>\n      <cbc:Telephone>+49 30 1234567</cbc:Telephone>\n      <cbc:ElectronicMail>rechnung@muster.de</cbc:ElectronicMail>\n    </cac:Contact>\n  </cac:Party>\n</cac:AccountingSupplierParty>",
+      "right": "<cac:AccountingSupplierParty>\n  <cac:Party>\n    <cac:Contact>\n      <cbc:Name>Buchhaltung</cbc:Name>\n      <cbc:Telephone>+49 30 1234567</cbc:Telephone>\n      <cbc:ElectronicMail>rechnung@muster.de</cbc:ElectronicMail>\n    </cac:Contact>\n  </cac:Party>\n</cac:AccountingSupplierParty>"
     },
     "BR-DE-6": {
       "syntax": "UBL",
-      "wrong": "<cac:Contact>\n  <cbc:Name>Buchhaltung</cbc:Name>\n  <cbc:ElectronicMail>rechnung@muster.de</cbc:ElectronicMail>\n</cac:Contact>",
-      "right": "<cac:Contact>\n  <cbc:Name>Buchhaltung</cbc:Name>\n  <cbc:Telephone>+49 30 1234567</cbc:Telephone>\n  <cbc:ElectronicMail>rechnung@muster.de</cbc:ElectronicMail>\n</cac:Contact>"
+      "wrong": "<cac:AccountingSupplierParty>\n  <cac:Party>\n    <cac:Contact>\n      <cbc:Name>Buchhaltung</cbc:Name>\n      <cbc:ElectronicMail>rechnung@muster.de</cbc:ElectronicMail>\n    </cac:Contact>\n  </cac:Party>\n</cac:AccountingSupplierParty>",
+      "right": "<cac:AccountingSupplierParty>\n  <cac:Party>\n    <cac:Contact>\n      <cbc:Name>Buchhaltung</cbc:Name>\n      <cbc:Telephone>+49 30 1234567</cbc:Telephone>\n      <cbc:ElectronicMail>rechnung@muster.de</cbc:ElectronicMail>\n    </cac:Contact>\n  </cac:Party>\n</cac:AccountingSupplierParty>"
     },
     "BR-DE-7": {
       "syntax": "UBL",
-      "wrong": "<cac:Contact>\n  <cbc:Name>Buchhaltung</cbc:Name>\n  <cbc:Telephone>+49 30 1234567</cbc:Telephone>\n</cac:Contact>",
-      "right": "<cac:Contact>\n  <cbc:Name>Buchhaltung</cbc:Name>\n  <cbc:Telephone>+49 30 1234567</cbc:Telephone>\n  <cbc:ElectronicMail>rechnung@muster.de</cbc:ElectronicMail>\n</cac:Contact>"
+      "wrong": "<cac:AccountingSupplierParty>\n  <cac:Party>\n    <cac:Contact>\n      <cbc:Name>Buchhaltung</cbc:Name>\n      <cbc:Telephone>+49 30 1234567</cbc:Telephone>\n    </cac:Contact>\n  </cac:Party>\n</cac:AccountingSupplierParty>",
+      "right": "<cac:AccountingSupplierParty>\n  <cac:Party>\n    <cac:Contact>\n      <cbc:Name>Buchhaltung</cbc:Name>\n      <cbc:Telephone>+49 30 1234567</cbc:Telephone>\n      <cbc:ElectronicMail>rechnung@muster.de</cbc:ElectronicMail>\n    </cac:Contact>\n  </cac:Party>\n</cac:AccountingSupplierParty>"
     },
     "BR-DE-8": {
       "syntax": "UBL",

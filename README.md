@@ -92,10 +92,11 @@ only there. Fragments, not documents: elements appear in the order the schema
 requires them, with the surrounding context needed to place them and nothing
 else.
 
-The fragments date from August 2026 and are older than the texts. Where the two
-disagree, the text is right: the `wrong` amount for `BR-CO-17` is one cent off,
-which the rule tolerates, and the `right` card number for `BR-51` is longer than
-the ten characters the rule allows.
+Placed in an otherwise valid invoice and run against `v2026-08-31`, every `right`
+fragment passes its rule and every `wrong` one fails it, with six exceptions. The
+`wrong` fragments for `BR-03`, `BR-09`, `BR-50`, `BR-DE-18` and
+`PEPPOL-EN16931-R043-2` do not trigger their rule, and the rule of `BR-CO-25` is
+no longer in the set.
 
 Coverage is by family, and complete in four of them:
 
