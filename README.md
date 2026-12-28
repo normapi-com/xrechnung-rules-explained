@@ -92,6 +92,11 @@ only there. Fragments, not documents: elements appear in the order the schema
 requires them, with the surrounding context needed to place them and nothing
 else.
 
+The fragments date from August 2026 and are older than the texts. Where the two
+disagree, the text is right: the `wrong` amount for `BR-CO-17` is one cent off,
+which the rule tolerates, and the `right` card number for `BR-51` is longer than
+the ten characters the rule allows.
+
 Coverage is by family, and complete in four of them:
 
 | Family | Explained | Can fire in `v2026-08-31` |
@@ -106,8 +111,9 @@ Coverage is by family, and complete in four of them:
 The 132nd entry is `BR-CO-25` (a due date or payment terms). It could fire in
 `v2026-01-31` and is no longer in the German rule set.
 
-The texts were written against `v2026-01-31`. Where one disagrees with the
-findings above, as `BR-61` does about CII, the findings are the newer.
+The texts describe `v2026-08-31` and are the ones NormAPI returns with its
+findings. Where one mentions "the rule text above" or "the expression below", it
+means the official rule text and its test, which are in the rule set you download.
 
 Not covered here: mostly the per-category VAT rules, the code lists and the
 decimal-place rules, then the extension (`BR-DEX`), vehicle (`BR-DE-CVD`) and
