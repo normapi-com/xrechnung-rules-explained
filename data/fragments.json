@@ -16,7 +16,7 @@
     },
     "BR-03": {
       "syntax": "UBL",
-      "wrong": "<cbc:ID>RE-2026-0042</cbc:ID>\n<cbc:IssueDate>26.08.2026</cbc:IssueDate>",
+      "wrong": "<cbc:ID>RE-2026-0042</cbc:ID>",
       "right": "<cbc:ID>RE-2026-0042</cbc:ID>\n<cbc:IssueDate>2026-08-26</cbc:IssueDate>"
     },
     "BR-04": {
@@ -46,7 +46,7 @@
     },
     "BR-09": {
       "syntax": "UBL",
-      "wrong": "<cac:PostalAddress>\n  <cbc:CityName>Berlin</cbc:CityName>\n  <cbc:PostalZone>10115</cbc:PostalZone>\n  <cac:Country>\n    <cbc:IdentificationCode>Deutschland</cbc:IdentificationCode>\n  </cac:Country>\n</cac:PostalAddress>",
+      "wrong": "<cac:PostalAddress>\n  <cbc:CityName>Berlin</cbc:CityName>\n  <cbc:PostalZone>10115</cbc:PostalZone>\n</cac:PostalAddress>",
       "right": "<cac:PostalAddress>\n  <cbc:CityName>Berlin</cbc:CityName>\n  <cbc:PostalZone>10115</cbc:PostalZone>\n  <cac:Country>\n    <cbc:IdentificationCode>DE</cbc:IdentificationCode>\n  </cac:Country>\n</cac:PostalAddress>"
     },
     "BR-10": {
@@ -231,7 +231,7 @@
     },
     "BR-50": {
       "syntax": "UBL",
-      "wrong": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>58</cbc:PaymentMeansCode>\n</cac:PaymentMeans>",
+      "wrong": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>58</cbc:PaymentMeansCode>\n  <cac:PayeeFinancialAccount>\n    <cbc:ID></cbc:ID>\n  </cac:PayeeFinancialAccount>\n</cac:PaymentMeans>",
       "right": "<cac:PaymentMeans>\n  <cbc:PaymentMeansCode>58</cbc:PaymentMeansCode>\n  <cac:PayeeFinancialAccount>\n    <cbc:ID>DE02120300000000202051</cbc:ID>\n  </cac:PayeeFinancialAccount>\n</cac:PaymentMeans>"
     },
     "BR-51": {
@@ -431,7 +431,7 @@
     },
     "BR-DE-18": {
       "syntax": "UBL",
-      "wrong": "<cac:PaymentTerms>\n  <cbc:Note>2 % Skonto bei Zahlung innerhalb von 14 Tagen</cbc:Note>\n</cac:PaymentTerms>",
+      "wrong": "<cac:PaymentTerms>\n  <cbc:Note>#SKONTO#TAGE=14#PROZENT=2#\nZahlbar innerhalb von 30 Tagen netto</cbc:Note>\n</cac:PaymentTerms>",
       "right": "<cac:PaymentTerms>\n  <cbc:Note>#SKONTO#TAGE=14#PROZENT=2.00#\nZahlbar innerhalb von 30 Tagen netto</cbc:Note>\n</cac:PaymentTerms>"
     },
     "BR-DE-19": {
@@ -601,7 +601,7 @@
     },
     "PEPPOL-EN16931-R043-2": {
       "syntax": "CII",
-      "wrong": "<ram:GrossPriceProductTradePrice>\n  <ram:ChargeAmount>110.00</ram:ChargeAmount>\n  <ram:AppliedTradeAllowanceCharge>\n    <ram:ChargeIndicator>\n      <udt:Indicator>FALSE</udt:Indicator>\n    </ram:ChargeIndicator>\n    <ram:ActualAmount>10.00</ram:ActualAmount>\n  </ram:AppliedTradeAllowanceCharge>\n</ram:GrossPriceProductTradePrice>",
+      "wrong": "<ram:GrossPriceProductTradePrice>\n  <ram:ChargeAmount>110.00</ram:ChargeAmount>\n  <ram:AppliedTradeAllowanceCharge>\n    <ram:ChargeIndicator>\n      <udt:Indicator>0</udt:Indicator>\n    </ram:ChargeIndicator>\n    <ram:ActualAmount>10.00</ram:ActualAmount>\n  </ram:AppliedTradeAllowanceCharge>\n</ram:GrossPriceProductTradePrice>",
       "right": "<ram:GrossPriceProductTradePrice>\n  <ram:ChargeAmount>110.00</ram:ChargeAmount>\n  <ram:AppliedTradeAllowanceCharge>\n    <ram:ChargeIndicator>\n      <udt:Indicator>false</udt:Indicator>\n    </ram:ChargeIndicator>\n    <ram:ActualAmount>10.00</ram:ActualAmount>\n  </ram:AppliedTradeAllowanceCharge>\n</ram:GrossPriceProductTradePrice>"
     },
     "PEPPOL-EN16931-R044": {

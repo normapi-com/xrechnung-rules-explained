@@ -93,10 +93,8 @@ requires them, with the surrounding context needed to place them and nothing
 else.
 
 Placed in an otherwise valid invoice and run against `v2026-08-31`, every `right`
-fragment passes its rule and every `wrong` one fails it, with six exceptions. The
-`wrong` fragments for `BR-03`, `BR-09`, `BR-50`, `BR-DE-18` and
-`PEPPOL-EN16931-R043-2` do not trigger their rule, and the rule of `BR-CO-25` is
-no longer in the set.
+fragment passes its rule and every `wrong` one fails it. The one exception is
+`BR-CO-25`, whose rule is no longer in the set.
 
 Coverage is by family, and complete in four of them:
 
