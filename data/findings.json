@@ -8,20 +8,20 @@
       "codesInSharedChecks": 8
     },
     "EN16931-CII": {
-      "assertions": 779,
-      "distinctCodes": 779,
-      "sharedChecks": 9,
-      "codesInSharedChecks": 18
+      "assertions": 806,
+      "distinctCodes": 806,
+      "sharedChecks": 8,
+      "codesInSharedChecks": 16
     },
     "XRechnung-UBL": {
-      "assertions": 76,
-      "distinctCodes": 76,
+      "assertions": 77,
+      "distinctCodes": 77,
       "sharedChecks": 0,
       "codesInSharedChecks": 0
     },
     "XRechnung-CII": {
-      "assertions": 71,
-      "distinctCodes": 71,
+      "assertions": 74,
+      "distinctCodes": 74,
       "sharedChecks": 0,
       "codesInSharedChecks": 0
     }
@@ -59,13 +59,6 @@
       "codes": [
         "BR-44",
         "BR-CO-24"
-      ]
-    },
-    {
-      "layer": "EN16931-CII",
-      "codes": [
-        "BR-50",
-        "BR-61"
       ]
     },
     {

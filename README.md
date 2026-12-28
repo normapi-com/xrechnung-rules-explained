@@ -14,7 +14,7 @@ rather than a copy that went stale.
 ## What compiling the rule set turns up
 
 Run it yourself: `scripts/fetch-ruleset.sh && node scripts/analyse.mjs ruleset`.
-The numbers below are for `v2026-01-31` (XRechnung 3.0.2).
+The numbers below are for `v2026-08-31` (XRechnung 3.0.2).
 
 ### Four rules can never fail
 
@@ -29,7 +29,7 @@ conformance list, and no validator built on this rule set will ever emit one.
 If you are writing test cases against them, you are writing test cases for
 nothing.
 
-### Thirteen groups of codes are the same check under different names
+### Twelve groups of codes are the same check under different names
 
 One mistake, two error codes. The pairs that matter most in practice:
 
@@ -39,17 +39,19 @@ One mistake, two error codes. The pairs that matter most in practice:
 | `BR-38` = `BR-CO-22` | UBL + CII | document charge needs a reason |
 | `BR-42` = `BR-CO-23` | UBL + CII | line allowance needs a reason |
 | `BR-44` = `BR-CO-24` | UBL + CII | line charge needs a reason |
-| `BR-50` = `BR-61` | CII only | credit transfer needs an account |
 | `BR-O-11` = `BR-O-12` | CII only | not-subject-to-VAT: other categories |
 | `BR-O-13` = `BR-O-14` | CII only | not-subject-to-VAT: document allowances and charges |
 | `CII-SR-184` = `CII-SR-193` | CII only | syntax binding |
 | `CII-SR-333` = `CII-SR-334` | CII only | syntax binding |
 
-`BR-50` and `BR-61` are the interesting one: in **UBL** they have different
-contexts — `BR-50` only fires once a `PayeeFinancialAccount` element exists, so
-omitting the group entirely reports `BR-61` alone — while in **CII** they
-compile to one check and always report together. A rule whose behaviour depends
-on the syntax is exactly the kind of thing that costs somebody an afternoon.
+`BR-50` and `BR-61`, a credit transfer needs an account, were a thirteenth
+group until `v2026-01-31`: in **CII** they compiled to one check and always
+reported together. In `v2026-08-31` they differ. `BR-50` wants a value that is
+not empty, `BR-61` only that the element is there, so an empty `ram:IBANID`
+reports `BR-50` alone. In **UBL** they never were the same: `BR-50` only fires
+once a `PayeeFinancialAccount` element exists, so omitting the group entirely
+reports `BR-61` alone. A rule whose behaviour depends on the syntax is exactly
+the kind of thing that costs somebody an afternoon.
 
 **The method matters here.** Comparing only the test expression reports about
 ninety codes as duplicates, and most of them are not: `BR-02` and `BR-21` both
@@ -62,9 +64,9 @@ on. `analyse.mjs` does; a grep does not.
 | Layer | Assertion ids | Groups sharing one check |
 |---|---|---|
 | EN16931-UBL | 979 | 4 |
-| EN16931-CII | 779 | 9 |
-| XRechnung-UBL | 76 | 0 |
-| XRechnung-CII | 71 | 0 |
+| EN16931-CII | 806 | 8 |
+| XRechnung-UBL | 77 | 0 |
+| XRechnung-CII | 74 | 0 |
 
 Every duplicate and every no-op is in the European layer. The German CIUS on top
 of it has neither. Note that the assertion-id counts include the `UBL-CR-*` and
@@ -92,18 +94,26 @@ else.
 
 Coverage is by family, and complete in four of them:
 
-| Family | Explained | Can fire |
+| Family | Explained | Can fire in `v2026-08-31` |
 |---|---|---|
 | `BR` (EN 16931 core) | 58 | 58 |
-| `BR-DE` (XRechnung) | 31 | 31 |
+| `BR-DE` (XRechnung, the numbered rules) | 31 | 31 |
 | `PEPPOL-EN16931` | 23 | 23 |
-| `BR-CO` (consistency) | 20 | 20 |
-| **total** | **132** | **300** |
+| `BR-CO` (consistency) | 19 | 19 |
+| everything else | 0 | 172 |
+| **total** | **131** | **303** |
 
-Not covered: the code-list family and the per-category VAT rules — roughly 160
-rules of "this coded value must come from that list" and the same nine
-requirements restated once per tax category. They are better served by one page
-per family than by 160 near-identical entries, and that page is not written yet.
+The 132nd entry is `BR-CO-25` (a due date or payment terms). It could fire in
+`v2026-01-31` and is no longer in the German rule set.
+
+The texts were written against `v2026-01-31`. Where one disagrees with the
+findings above, as `BR-61` does about CII, the findings are the newer.
+
+Not covered here: mostly the per-category VAT rules, the code lists and the
+decimal-place rules, then the extension (`BR-DEX`), vehicle (`BR-DE-CVD`) and
+temporary (`BR-TMP`) rules. The current explanations, those families included, are at
+[normapi.com/en/errors](https://normapi.com/en/errors) (German:
+[normapi.com/de/fehler](https://normapi.com/de/fehler)).
 
 ## Using it
 
@@ -159,7 +169,7 @@ for (const finding of result.findings) {
 ## Eleven online validators, measured
 
 `data/online-validators-2026-09-15/` holds the raw data behind
-[a comparison of eleven free e-invoice validation sites](https://normapi.de/studie/online-validatoren),
+[a comparison of eleven free e-invoice validation sites](https://normapi.com/en/study/online-validators),
 run on 15 September 2026: the nine test files, the official KoSIT run used as the
 control, the European Commission ITB run, and every observation recorded verbatim
 from each tool's own report.
@@ -174,9 +184,9 @@ else. Every operator named was emailed their own entry on the day it went up.
 
 ## Where this comes from
 
-These explanations are written and maintained for
-[normapi.de/fehler](https://normapi.de/fehler), a commercial XRechnung
-validation API. They are exported here because a reference nobody can read
+These explanations were written for the
+[error reference](https://normapi.com/en/errors) of NormAPI, a commercial
+XRechnung validation API. They are exported here because a reference nobody can read
 offline, cite, or check into their own repository is less useful than one they
 can — and because the findings above are worth more in the open than on a
 marketing page.
@@ -187,7 +197,7 @@ repository does not, so that the rule set stays the reader's own download.
 ## Licence
 
 - `data/*.json` — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use
-  them, translate them, build on them; credit normapi.de.
+  them, translate them, build on them; credit normapi.com.
 - `data/online-validators-2026-09-15/corpus/*` — derived from the KoSIT test
   suite and still **Apache-2.0**; that directory's README has the detail.
 - `scripts/*` — MIT.

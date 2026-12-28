@@ -1,8 +1,8 @@
 # Eleven online validators, the same invoice, one day
 
 Raw data for the comparison published at
-<https://normapi.de/studie/online-validatoren> (English:
-<https://normapi.de/en/study/online-validators>).
+<https://normapi.com/de/studie/online-validatoren> (English:
+<https://normapi.com/en/study/online-validators>).
 
 On 15 September 2026, files from the official KoSIT test suite were put through
 eleven freely accessible e-invoice validation sites. This directory holds the
@@ -87,4 +87,4 @@ anyone had to find it themselves.
 The files under `corpus/` derive from the KoSIT test suite and remain under
 **Apache-2.0**; see the upstream repository for the notice. Everything else in
 this directory — the result data, the scripts and this README — is **CC BY 4.0**.
-Attribution: NormAPI, normapi.de.
+Attribution: NormAPI, normapi.com.

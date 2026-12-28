@@ -5,9 +5,9 @@
 # Usage:  scripts/fetch-ruleset.sh [target-dir]
 set -euo pipefail
 
-TAG="v2026-01-31"
-FILE="xrechnung-3.0.2-validator-configuration-2026-01-31.zip"
-SHA256="6a5a5911a421b25fbc423f62f93f894df7b236f5d73ca4f84bb222a945082704"
+TAG="v2026-08-31"
+FILE="xrechnung-3.0.2-validator-configuration-2026-08-31.zip"
+SHA256="2530cd107c414511c5d0462ec10f886910395abfca820db82e83d70bf01221a8"
 URL="https://github.com/itplr-kosit/validator-configuration-xrechnung/releases/download/${TAG}/${FILE}"
 
 TARGET="${1:-ruleset}"
